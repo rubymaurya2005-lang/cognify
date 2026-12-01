@@ -1,6 +1,6 @@
 Cognifyz Technologies - Data Analysis Internship Project
 📌 Overview
-This repository contains the completed tasks and analysis for my Data Analysis / Data Science Internship at Cognifyz Technologies. The project focuses on performing comprehensive Exploratory Data Analysis (EDA) and visualizing a restaurant dataset to uncover key business insights, statistical trends, pricing distributions, and geographic clustering patterns.
+This repository contains the completed tasks and analysis for my Data Analysis Internship at Cognifyz Technologies. The project focuses on performing comprehensive Exploratory Data Analysis (EDA) and visualizing a restaurant dataset to uncover key business insights, statistical trends, pricing distributions, and geographic clustering patterns.
 
 📂 Project Structure
 ├── cognifyz dataset.xls                    # Raw dataset containing restaurant details
